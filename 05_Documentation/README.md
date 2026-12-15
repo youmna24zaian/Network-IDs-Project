@@ -39,4 +39,12 @@ Detailed guides:
 - [Step 10](steps/STEP_10_final_test_and_diagnostics.md)
 - [Step 11](steps/STEP_11_prediction_contracts_registry_and_model_card.md)
 
-Existing [dataset dictionary](dataset_dictionaries/lsnm2024_feature_dictionary.md), [EDA report](reports/03_lsnm2024_eda_report.md), and [model card](model_cards/lsnm2024_model_card.md) remain the project-specific source artifacts.
+## Published project artifacts
+
+The generated documentation and reporting artifacts included in this repository are stored under [04_Reports/](../04_Reports/):
+
+- [Dataset feature dictionary](../04_Reports/dataset_dictionaries/lsnm2024_feature_dictionary.md)
+- [EDA report](../04_Reports/reports/03_lsnm2024_eda_report.md)
+- [Model card](../04_Reports/model_cards/lsnm2024_model_card.md)
+
+The notebook workflow may create additional local runtime outputs that are not committed to this repository. See [Reproducibility and Limitations](REPRODUCIBILITY_AND_LIMITATIONS.md).
