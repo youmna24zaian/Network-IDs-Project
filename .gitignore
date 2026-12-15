@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+*.pfx
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated models
+data/
+models/
+*.pkl
+*.bak
+
+# Keep report CSV outputs trackable
+!04_Reports/**/*.csv
+
+# Editors and operating system files
+.idea/
+Thumbs.db
+.DS_Store
