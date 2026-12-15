@@ -1,4 +1,0 @@
-# Development and notebook-kernel tools
--r requirements.txt
-ipykernel>=6.25
-pytest>=7.0
