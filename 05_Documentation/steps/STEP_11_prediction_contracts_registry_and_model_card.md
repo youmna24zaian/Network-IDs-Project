@@ -18,12 +18,25 @@ Package model predictions and evaluation metadata in consistent machine-readable
 5. The model registry JSON records model artifact paths, feature names, class definitions, thresholds, and reload-parity status.
 6. The English model card is generated with the model setup, final-test results, class-level breakdown, and governance/generalization limitations.
 
-## Outputs
+## Notebook runtime outputs
+
+When the notebook is run, it documents these local output paths:
 
 - `outputs/predictions/network_final_test_unified_predictions_v1.csv` and binary companion CSV.
 - `outputs/metrics/network/network_final_test_evaluation_v1.json`.
 - `models/network/network_model_registry_v1.json`.
 - `docs/model_cards/lsnm2024_model_card.md`.
+
+These are runtime paths, not a claim that every generated file is committed at that exact location in this repository. In particular, trained model binaries and prediction CSVs are not currently included.
+
+## Published repository copies
+
+The curated report/model-card files currently committed to GitHub are stored under:
+
+- [Model card — Markdown](../../04_Reports/model_cards/lsnm2024_model_card.md).
+- [Binary model card — JSON](../../04_Reports/mlops/model_cards/reg_7_NETWORK_Binary_card.json).
+- [Multiclass model card — JSON](../../04_Reports/mlops/model_cards/reg_8_NETWORK_Multiclass_card.json).
+- [Evaluation metrics and supporting outputs](../../04_Reports/outputs/).
 
 ## Validation checklist
 
