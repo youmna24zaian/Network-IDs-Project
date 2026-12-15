@@ -8,7 +8,7 @@ It is an offline dataset-based ML project. It does not contain a live packet sen
 
 ## Problem framing
 
-The project examines network traffic represented by CSV captures and derives window-level behavioral features to distinguish Normal traffic from attack activity and to identify attack families. The modeling stage contains two tasks:
+The project examines network traffic represented by CSV captures and derives window-level behavioral features to distinguish Normal traffic from attack activity and identify attack families. The modeling stage contains two tasks:
 
 1. **Binary detection:** `Normal` versus `Attack`.
 2. **Multiclass identification:** `Normal` plus 15 attack families (16 classes total).
@@ -30,9 +30,9 @@ Raw host identifiers and topology fields (such as IP/MAC addresses, frame IDs, a
 
 ## Main references
 
-- [Notebook run guide](../notebooks/README.md)
+- [Notebook run guide](../02_Notebooks/README.md)
 - [Workflow and methodology](WORKFLOW_AND_METHODOLOGY.md)
-- [Step-by-step documentation](steps/)
+- [Step-by-step documentation](steps/README.md) (see the [step guides directory](steps/))
 - [Reproducibility and limitations](REPRODUCIBILITY_AND_LIMITATIONS.md)
 
 ## Source repository
