@@ -51,4 +51,4 @@ The feature extractor may read identity-bearing source columns to calculate temp
 
 ## Reading the notebooks
 
-Each step begins with a Markdown code walkthrough describing the goal, prerequisites, sequence, outputs, validation checks, and limitations. The Python code immediately below performs that step. The detailed standalone pages are under [`docs/steps/`](steps/).
+Each step begins with a Markdown code walkthrough describing the goal, prerequisites, sequence, outputs, validation checks, and limitations. The Python code immediately below performs that step. The detailed standalone pages are under [steps/](steps/).
