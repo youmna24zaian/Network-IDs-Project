@@ -32,7 +32,7 @@ Raw host identifiers and topology fields (such as IP/MAC addresses, frame IDs, a
 
 - [Notebook run guide](../02_Notebooks/README.md)
 - [Workflow and methodology](WORKFLOW_AND_METHODOLOGY.md)
-- [Step-by-step documentation](steps/README.md) (see the [step guides directory](steps/))
+- [Step-by-step documentation](steps/)
 - [Reproducibility and limitations](REPRODUCIBILITY_AND_LIMITATIONS.md)
 
 ## Source repository
