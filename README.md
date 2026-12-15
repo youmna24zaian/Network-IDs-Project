@@ -1,8 +1,8 @@
 # Network Intrusion Detection System (Network IDS)
 
-A curated Network Intrusion Detection System project focused on the **LSNM2024 network-traffic dataset**, covering data auditing, behavioral feature engineering, exploratory analysis, machine-learning model development, evaluation, and an offline Streamlit analytics dashboard.
+A curated Network Intrusion Detection System project focused on the **LSNM2024 network-traffic dataset**, covering data auditing, behavioral feature engineering, exploratory analysis, machine-learning model development, evaluation, and project reporting.
 
-The repository currently contains two sequential Jupyter notebooks documenting 11 project steps. The notebooks include walkthroughs, while the detailed guides are maintained under `05_Documentation/`.
+The repository currently contains two sequential Jupyter notebooks documenting 11 project steps. It also includes an offline Streamlit dashboard that preserves a separate, historical Pre-Integration analysis snapshot. The dashboard is not a live monitor and its historical figures are not outputs of the current LSNM2024 notebook workflow.
 
 ## Repository structure
 
@@ -10,7 +10,7 @@ The repository currently contains two sequential Jupyter notebooks documenting 1
 Network-IDs-Project/
 ├── 01_Datasets/              # Raw_Data and Sample_Data
 ├── 02_Notebooks/             # Two sequential LSNM2024 notebooks + run guide
-├── 03_Dashboard/             # Streamlit app, data, tests, configuration
+├── 03_Dashboard/             # Offline dashboard, historical summary, tests
 ├── 04_Reports/
 │   ├── dataset_dictionaries/
 │   ├── mlops/model_cards/
@@ -100,10 +100,10 @@ The modeling split is stratified at the behavioral-window level, not grouped by 
 
 ## Streamlit dashboard
 
-The offline analytical dashboard is under `03_Dashboard/`.
+The offline dashboard is under `03_Dashboard/`. It preserves a **historical Pre-Integration analysis snapshot** whose six original source notebooks are not included in the current repository. Its figures and summary should not be interpreted as freshly generated from the two LSNM2024 notebooks.
 
 - [Dashboard overview and run instructions](03_Dashboard/README.md)
-- [Dashboard source traceability](03_Dashboard/SOURCE_TRACEABILITY.md)
+- [Dashboard source traceability and historical source status](03_Dashboard/SOURCE_TRACEABILITY.md)
 
 Run it from the repository root:
 
@@ -112,7 +112,7 @@ python -m pip install -r requirements.txt
 python -m streamlit run 03_Dashboard/app.py
 ```
 
-The dashboard presents selected project findings. It is **not** a live packet monitor or a deployed intrusion-detection service. Its bundled summary data is `03_Dashboard/Data/verified_project_summary.json`.
+The dashboard is **not** a live packet monitor or a deployed intrusion-detection service. Its bundled summary data is `03_Dashboard/Data/verified_project_summary.json`.
 
 Run the dashboard checks:
 
@@ -147,7 +147,7 @@ Start with the [Documentation Index](05_Documentation/README.md):
 - [Code Reference](05_Documentation/CODE_REFERENCE.md)
 - [Reproducibility and Limitations](05_Documentation/REPRODUCIBILITY_AND_LIMITATIONS.md)
 
-The 11 detailed step guides are in [05_Documentation/steps/](05_Documentation/steps/).
+The 11 detailed step guides are available in [05_Documentation/steps/](05_Documentation/steps/).
 
 ## Parent project
 
