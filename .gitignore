@@ -1,16 +1,27 @@
 # Secrets and local configuration
 .env
+.env.*
+!.env.example
 *.pfx
 *.key
+*.pem
+**/.streamlit/secrets.toml
 
 # Python
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
 build/
 dist/
+htmlcov/
+.coverage
+coverage.xml
 
 # Jupyter
 .ipynb_checkpoints/
@@ -26,5 +37,6 @@ models/
 
 # Editors and operating system files
 .idea/
+.vscode/
 Thumbs.db
 .DS_Store
