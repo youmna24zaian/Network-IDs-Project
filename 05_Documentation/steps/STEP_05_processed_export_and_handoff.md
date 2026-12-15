@@ -16,12 +16,25 @@ Persist the engineered windows and create the metadata/documentation contract re
 4. An English EDA report records the audit and exploratory findings for later review.
 5. The final status messages print the paths of the processed windows, hand-off JSON, feature dictionary, and EDA report.
 
-## Outputs
+## Notebook runtime outputs
+
+The notebook's documented runtime paths are:
 
 - `data/processed/lsnm2024/lsnm2024_clean_windows.parquet` or the Pickle fallback.
 - `outputs/eda/lsnm2024/lsnm2024_eda_handoff_v1.json`.
 - `docs/dataset_dictionaries/lsnm2024_feature_dictionary.md` and `.json`.
 - `docs/reports/03_lsnm2024_eda_report.md`.
+
+These are local execution paths produced when the notebook is run from the project root. They are not all committed at those same paths in this GitHub repository.
+
+## Published repository copies
+
+The curated documentation/report files currently committed to GitHub are stored under:
+
+- [Feature dictionary — Markdown](../../04_Reports/dataset_dictionaries/lsnm2024_feature_dictionary.md).
+- [Feature dictionary — JSON](../../04_Reports/dataset_dictionaries/lsnm2024_feature_dictionary.json).
+- [EDA report](../../04_Reports/reports/03_lsnm2024_eda_report.md).
+- [EDA figures and metrics](../../04_Reports/outputs/).
 
 ## Validation checklist
 
